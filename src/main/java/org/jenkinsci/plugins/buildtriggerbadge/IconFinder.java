@@ -123,6 +123,12 @@ public class IconFinder {
         defineIconForCause(
                 "org.jenkinsci.plugins.parameterizedscheduler.ParameterizedTimerTriggerCause",
                 "symbol-time-outline plugin-ionicons-api");
+        defineIconForCause(
+                "org.jenkinsci.plugins.registry.notification.webhook.dockerhub.DockerHubWebHookCause",
+                "symbol-logo-docker plugin-ionicons-api");
+        defineIconForCause(
+                "org.jenkinsci.plugins.registry.notification.webhook.dockerregistry.DockerRegistryWebHookCause",
+                "symbol-logo-docker plugin-ionicons-api");
     }
 
     private static void defineIconForCause(Class<?> clazz, String path) {
